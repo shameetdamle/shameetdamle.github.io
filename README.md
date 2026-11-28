@@ -1,4 +1,4 @@
-# shameet.github.io
+# shameetdamle.github.io
 
 Minimal, industrial-precision portfolio for **Shameet Ajay Damle** — Automation & Robotics Engineering undergraduate at MES Wadia College of Engineering (SPPU), Pune.
 
@@ -27,4 +27,4 @@ npm run preview
 
 ## GitHub Pages Deployment
 
-Configured with `base: '/'` in `vite.config.ts`, `public/.nojekyll`, and `.github/workflows/deploy.yml` for automatic deployment to `https://shameet.github.io` on push to `main`.
+Configured with `base: '/'` in `vite.config.ts`, `public/.nojekyll`, and `.github/workflows/deploy.yml` for automatic deployment to `https://shameetdamle.github.io` on push to `main`.

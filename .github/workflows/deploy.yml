@@ -1,4 +1,4 @@
-name: Deploy shameet.github.io to GitHub Pages
+name: Deploy shameetdamle.github.io to GitHub Pages
 
 on:
   push:
